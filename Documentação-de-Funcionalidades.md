@@ -1,4 +1,4 @@
-Documentação de Funcionalidades
+**Documentação de Funcionalidades**
 
 **Cadastrar Pacientes**
 
@@ -28,7 +28,9 @@ Para os pacientes consultarem
 
 Sendo um profissional 
 Posso consultar os agendamentos
-Para verificar o nome e os dados do paciente,  hora do agendamento da consulta e  a quantidade de pacientes agendados.  
+Para verificar o nome e os dados do paciente,  hora do agendamento da consulta e  a quantidade de pacientes agendados. 
+
+ 
 
 **Consultar os Pacientes **
 
