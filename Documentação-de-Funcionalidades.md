@@ -1,3 +1,10 @@
+Consultar os Agendamentos
+
+Sendo um profissional 
+Posso consultar os agendamentos
+Para 
+
+
 **Documentação de Funcionalidades**
 
 **Consultar os Agendamentos **
