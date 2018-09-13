@@ -19,7 +19,7 @@ Tela de atendimento:
 A tela de atendimento é onde o profissional faz a recepção do paciente que o mesmo já está pronto para ser atendido, onde os dados do paciente é salvo e enviado para o médico de que o paciente já se encontra no hospital e o aguarda para ser diagnosticado.  
 
 Relatórios dos atendimentos:
-Tela onde o médico ou especialista após a avaliação salva o resultado das avaliações após cada consulta sempre atualizando no sistema  novos resultados da consulta e onde faz algumas observações sobre o paciente. Também caso necessário  um pedido para uma nova avaliação a ser agendada no futuro. 
+Tela onde o médico ou especialista após a avaliação salva o resultado das avaliações após cada consulta deve ser sempre atualizado no sistema os novos resultados da consulta e armazenados. Onde faz algumas observações sobre o paciente, também caso necessário  um pedido para uma nova avaliação a ser agendada no futuro. 
 
 
 
