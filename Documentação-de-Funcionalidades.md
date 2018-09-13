@@ -1,9 +1,8 @@
-Consultar os Agendamentos 
+**Consultar os Agendamento**
 
 Sendo um profissional 
 Posso consultar os agendamentos
 Para verificar o nome e os dados do usuário,  hora do agendamento da consulta e  a quantidade de usuários agendados.  
-
 Cadastrar Usuários
 
 Sendo um operador comum
