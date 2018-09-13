@@ -1,9 +1,10 @@
 **Documentação de Funcionalidades**
 
-Consultar os Agendamentos 
+**Consultar os Agendamentos **
 Sendo um profissional 
 Posso consultar os agendamentos
-Para verificar o nome e os dados do paciente,  hora do agendamento da consulta e  a quantidade de usuários agendados.  
+Para verificar o nome e os dados do paciente,  hora do agendamento da consulta
+ e  a quantidade de usuários agendados.  
 
 Cadastrar Usuários
 
