@@ -9,6 +9,7 @@ O projeto consiste na construção de uma ferramenta para o gerenciamento de uma
 1.3 Requisitos do Software
 
 Requisitos do Sistema
+
 Tela de cadastros:
 Uma coletânea de dados, que reúne todas as informações possíveis, dos pacientes e profissionais onde os dados serão registrados automaticamente em um banco de dados, tanto dados de pacientes como de funcionários sendo realizado essa coleta de informações apenas na primeira vez do paciente no hospital, visitas futuras do mesmo as informações do paciente já devem estar à salvo no sistema. 
 
