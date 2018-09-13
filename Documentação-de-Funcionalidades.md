@@ -1,24 +1,24 @@
 **Documentação de Funcionalidades**
 
-**Consultar os Agendamentos **
-**Sendo **um profissional 
-**Posso **consultar os agendamentos
-**Para **verificar o nome e os dados do paciente,  hora do agendamento da consulta e  a quantidade de usuários agendados.  
+Consultar os Agendamentos 
+Sendo um profissional 
+Posso consultar os agendamentos
+Para verificar o nome e os dados do paciente,  hora do agendamento da consulta e  a quantidade de usuários agendados.  
 
-**Cadastrar Usuários**
+Cadastrar Usuários
 
 Sendo um operador comum
 Posso cadastrar os pacientes
 Para cadastrar novos pacientes 
 
-**Cadastrar Consultar Agendamentos**
+Cadastrar Consultar Agendamentos
 
 Sendo um operador comum
 Posso consultar os  agendamentos.
 Para  verificar o nome e os dados do paciente,  hora do agendamento da consulta e  a quantidade de pacientes agendados.
 
 
-**Cadastrar Especialidades **
+Cadastrar Especialidades 
 
 Sendo um operador comum
 Posso cadastrar especialidades.
