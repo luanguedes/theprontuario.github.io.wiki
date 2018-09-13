@@ -1,4 +1,4 @@
-                                          Documentação de Funcionalidades
+**Documentação de Funcionalidades**
 
 **Consultar os Agendamentos **
 **Sendo **um profissional 
