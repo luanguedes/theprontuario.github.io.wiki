@@ -33,9 +33,9 @@ O usuário interage com o sistema através da interface, ao realizar qualquer op
 
 **3.1. Visão Geral**
 
-A interface é a front-end do sistema, é a comunicação entre o usuário e o sistema, deve ser de fácil entendimento ao usuário.
+*A interface é a front-end do sistema, é a comunicação entre o usuário e o sistema, deve ser de fácil entendimento ao usuário.
 * Logo em seguida vem a parte que realiza as operações, com auxílio das linguagens de programação acima descritas, deve processar e encaminhar os dados conforme as solicitações do operador, encaminha e redireciona os dados para o banco de dados.
-O banco de dados armazena os dados e os disponibiliza quando necessário, deve estar normalizado para o melhor acesso aos dados.
+*O banco de dados armazena os dados e os disponibiliza quando necessário, deve estar normalizado para o melhor acesso aos dados.
 
 **4. Visão de Dados**
 
