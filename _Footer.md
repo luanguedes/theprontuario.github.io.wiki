@@ -42,3 +42,18 @@ self::$pdo = new PDO("mysql:host=" . HOST . "; charset=" . CHARSET . ";", USER, 
                 data_cadastro timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
                 data_alteracao timestamp NOT NULL DEFAULT '0000-00-00 00:00:00'
           )");
+
+
+
+self::$pdo->query("
+            ALTER TABLE especialidade
+               MODIFY idesp int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=1;"
+          );
+          self::$pdo->query("
+            ALTER TABLE paciente
+               MODIFY id int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=1;"
+          );
+          self::$pdo->query("
+            ALTER TABLE profissional
+               MODIFY id int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=1;"
+          );
